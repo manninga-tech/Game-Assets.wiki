@@ -1,4 +1,4 @@
-### Game Asset Design Considerations
+# Game Asset Design Considerations
 
 ## Overview
 

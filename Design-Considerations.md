@@ -26,12 +26,12 @@ As my end users are teenagers, I'll aim for my fuse box to be less cartoony and 
 - Textures match and don't feel out of place ( e.g warning on front of cover)
 - Having only a limited amount of bold colors (2 or 3 ) which aren't too bright
 
-### - Functionality
+###- Functionality
 - Moving parts like the lid not being tight or in a spot they might clip
 - Size of fuse fits in socket
 - Fixing rig if vertex paint selects wrong spots
 
-### - Usability
+###- Usability
 - Not too much detail that it becomes a clutter mess
 - Bold colors that makes sense to be there but also shows the player what is important
 - Different types of shade/color so parts don't blend into each are become too hard to what is what (e.g different shade of grey for a screw on the model)

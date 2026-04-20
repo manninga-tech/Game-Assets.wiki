@@ -9,7 +9,7 @@ As my end users are teenagers, I'll aim for my fuse box to be less cartoony and 
 
 
 ## Requirements
--* 
+- Lid/Cover panel
 
 
 ## Implications

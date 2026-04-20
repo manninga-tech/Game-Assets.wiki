@@ -21,7 +21,7 @@ As my end users are teenagers, I'll aim for my fuse box to be less cartoony and 
 - Sound of electrical sparks coming from fuse box
 
 ## Implications
-### - Aesthetics
+###- Aesthetics
 - Sticks to the style of being grim and realistic
 - Textures match and don't feel out of place ( e.g warning on front of cover)
 - Having only a limited amount of bold colors (2 or 3 ) which aren't too bright

@@ -20,6 +20,13 @@ As my end users are teenagers, I'll aim for my fuse box to be less cartoony and 
 - Metal material with plastic wires and glass fuse
 - Sound of electrical sparks coming from fuse box
 
+### - contents of fuse box
+- Fuse socket
+- On and off light
+- Panels with visible screws
+- Buttons
+- wires
+
 ## Implications
 ### - Aesthetics
 - Sticks to the style of being grim and realistic
@@ -35,3 +42,8 @@ As my end users are teenagers, I'll aim for my fuse box to be less cartoony and 
 - Not too much detail that it becomes a clutter mess
 - Bold colors that makes sense to be there but also shows the player what is important
 - Different types of shade/color so parts don't blend into each are become too hard to what is what (e.g different shade of grey for a screw on the model)
+
+### - Intellectual Property
+- No copying or using an existing fuse box
+- only using real life inspiration to understand how a fuse box looks 
+- if I need inspiration, make sure to change it enough that it looks different from the inspired model
